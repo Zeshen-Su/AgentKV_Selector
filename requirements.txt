@@ -1,0 +1,11 @@
+torch
+transformers>=4.51
+accelerate
+huggingface_hub
+pandas
+matplotlib
+tqdm
+
+# Optional: only needed when loading GPTQModel checkpoints with quantize_config.json.
+gptqmodel
+
